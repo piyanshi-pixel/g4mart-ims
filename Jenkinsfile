@@ -4,8 +4,8 @@ pipeline {
 
     environment {
         PHP_PATH         = 'C:\\xampp\\php\\php.exe'
-        COMPOSER_PATH    = 'C:\Users\ptrus\composer\composer\\composer.bat'
-        MYSQL_PATH       = 'C:\Program Files\MySQL\MySQL Server 8.0\bin\mysql.exe'
+        COMPOSER_PATH    = 'C:\\Users\\ptrus\\composer\\composer\\composer.bat'
+        MYSQL_PATH       = 'C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin\\mysql.exe'
         LOCAL_DEPLOYPATH = 'C:\\xampp\\htdocs\\g4mart-ims'
         PHP_DIR          = 'C:\\xampp\\php'
         TEST_DB          = 'g4mart_ims_test'
