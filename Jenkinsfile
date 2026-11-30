@@ -3,11 +3,11 @@ pipeline {
     agent any
 
     environment {
-        PHP_PATH         = 'D:\\Priya\\softwares\\php\\php.exe'
-        COMPOSER_PATH    = 'D:\\Priya\\softwares\\composer\\composer.bat'
-        MYSQL_PATH       = 'C:\\Program Files\\MySQL\\MySQL Server 5.7\\bin\\mysql.exe'
-        LOCAL_DEPLOYPATH = 'D:\\Xampp1\\htdocs\\g4mart-ims-main'
-        PHP_DIR          = 'D:\\Priya\\softwares\\php'
+        PHP_PATH         = 'C:\\xampp\\php\\php.exe'
+        COMPOSER_PATH    = 'C:\\Users\\ptrus\\composer\\composer\\composer.bat'
+        MYSQL_PATH       = 'C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin\\mysql.exe'
+        LOCAL_DEPLOYPATH = 'C:\\xampp\\htdocs\\g4mart-ims'
+        PHP_DIR          = 'C:\\xampp\\php'
         TEST_DB          = 'g4mart_ims_test'
     }
 
@@ -17,8 +17,8 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'main',
-                    credentialsId: 'github-raj123raj',
-                    url: 'https://github.com/raj123raj/g4mart-ims.git'
+                    credentialsId: 'GitHub-piyanshi-pixel',
+                    url: 'https://github.com/piyanshi-pixel/g4mart-ims.git'
             }
         }
 
